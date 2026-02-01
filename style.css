@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card */
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 360px;
+  padding: 35px 25px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.app h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Counter Number */
+#counter {
+  font-size: 64px;
+  font-weight: bold;
+  color: #667eea;
+  margin: 25px 0;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button Colors */
+.decrease {
+  background: #ff6b6b;
+  color: white;
+}
+
+.reset {
+  background: #feca57;
+}
+
+.increase {
+  background: #1dd1a1;
+  color: white;
+}
+
+/* Hover */
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* 🔥 Responsive tweak */
+@media (max-width: 400px) {
+  #counter {
+    font-size: 48px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
